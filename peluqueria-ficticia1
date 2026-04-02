@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Peluquería Ficticia</title>
+</head>
+
+<body style="font-family: Arial; margin:0; text-align:center;">
+
+  <!-- HERO -->
+  <div style="background:#111; color:white; padding:40px;">
+    <h1>Tu estilo, en manos profesionales</h1>
+    <p>Servicio personalizado, cercano y de calidad</p>
+
+    <a href="https://wa.me/34669495941" 
+    style="background:#25D366; color:white; padding:15px 25px; text-decoration:none; display:inline-block; margin-top:15px;">
+    Reserva por WhatsApp
+    </a>
+  </div>
+
+  <!-- SOBRE NOSOTROS -->
+  <div style="padding:30px;">
+    <p>
+    En nuestra peluquería creemos que cada persona es única. Ofrecemos un servicio personalizado, cercano y de calidad, pensado para realzar tu imagen y hacerte sentir bien.
+    </p>
+
+    <p>
+    Somos una peluquería de barrio donde vienes no solo a cortarte el cabello, sino a disfrutar de una experiencia profesional en un ambiente cómodo.
+    </p>
+  </div>
+
+  <!-- POR QUÉ ELEGIRNOS -->
+  <div style="background:#f4f4f4; padding:30px;">
+    <h2>¿Por qué elegirnos?</h2>
+
+    <p>✔ Atención personalizada</p>
+    <p>✔ Asesoramiento profesional</p>
+    <p>✔ Productos de calidad</p>
+    <p>✔ Puntualidad y trato cercano</p>
+  </div>
+
+  <!-- SERVICIOS -->
+  <div style="padding:30px;">
+    <h2>Nuestros servicios</h2>
+
+    <p>Corte masculino, femenino e infantil</p>
+    <p>Coloración y mechas</p>
+    <p>Tratamientos capilares</p>
+    <p>Peinados para eventos</p>
+    <p>Asesoramiento capilar</p>
+  </div>
+
+  <!-- CÓMO TRABAJAMOS -->
+  <div style="background:#f4f4f4; padding:30px;">
+    <h2>Cómo trabajamos</h2>
+
+    <p><b>1.</b> Escuchamos tus necesidades</p>
+    <p><b>2.</b> Asesoramos con profesionalidad</p>
+    <p><b>3.</b> Cuidamos cada detalle</p>
+  </div>
+
+  <!-- OPINIONES -->
+  <div style="padding:30px;">
+    <h2>Lo que dicen nuestros clientes</h2>
+
+    <p>"Siempre salgo encantada"</p>
+    <p>"Profesionalidad y cercanía"</p>
+    <p>"Ambiente agradable"</p>
+  </div>
+
+  <!-- FAQ -->
+  <div style="background:#f4f4f4; padding:30px;">
+    <h2>Preguntas frecuentes</h2>
+
+    <p><b>¿Trabajáis con cita previa?</b> Sí</p>
+    <p><b>¿Productos?</b> Profesionales</p>
+    <p><b>¿Niños?</b> Sí</p>
+  </div>
+  
+  
+  <!-- CTA FINAL -->
+  <div style="background:#111; color:white; padding:80px;">
+    <h2>Reserva tu cita</h2>
+
+     <a href="https://wa.me/34669495941" target="_blank">
+  <button style="display:block; margin:auto; margin-bottom:10px; padding: 12px 20px; font-size: 16px; background-color: #25D366; color: white; border: none; border-radius: 8px;">
+    Reservar ahora en whatsapp
+  </button>
+</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfdySPOmnoDR91XzZUPVRNxIxK0IHaxFA0pW02eu3ZNfUemvw/viewform?usp=header" target="_blank">
+  <button style="padding: 12px 20px; font-size: 16px; background-color: white; color: black; border: none; border-radius: 8px;">
+    Pedir cita
+  </button>
+</a>
+  </div>
+
+</body>
+</html>
